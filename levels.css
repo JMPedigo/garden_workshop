@@ -3,7 +3,14 @@
     grid-template-columns: 1fr 1fr;
 }
 
-#level-2
+#level-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#level-2 .peas {
+    grid-column: 1 / -1;
+}
 
 #level-3
 
