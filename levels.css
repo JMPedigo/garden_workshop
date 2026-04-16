@@ -1,4 +1,7 @@
-#level-1 
+#level-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
 
 #level-2
 
